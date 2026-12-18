@@ -1,0 +1,17 @@
+{
+  "name": "mob-ota-updates-feature-gating",
+  "displayName": "Safe Over-the-Air (OTA) Updates and Force-Upgrade Version Gates (Cập nhật Over-the-Air (OTA) An toàn và Cổng Bắt buộc Nâng cấp Phiên bản)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-ota-updates-feature-gating",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Safe Over-the-Air (OTA) Updates and Force-Upgrade Version Gates | Cập nhật Over-the-Air (OTA) An toàn và Cổng Bắt buộc Nâng cấp Phiên bản - Thiết kế luồng cập nhật OTA JS/tài nguyên an",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-ota-updates-feature-gating (Cập nhật Over-the-Air (OTA) An toàn và Cổng Bắt buộc Nâng cấp Phiên bản) to my current task",
+    "Validate inputs and checklist for mob-ota-updates-feature-gating"
+  ]
+}
